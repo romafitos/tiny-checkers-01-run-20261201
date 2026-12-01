@@ -15,8 +15,10 @@ trial against the house ladder through the make.fun env.
   node budget per move (no clock reads, so a replay plays the same game).
 - Transposition table, killer moves and a history table for move ordering;
   a capture search past the horizon so no leaf has a jump pending.
-- Evaluation: material, piece-square tables for men and kings, and a trade
-  bonus for the side ahead.
+- Late quiet moves searched one ply shallower first (re-searched if they look good).
+- Evaluation: material (king about 1.3 men), piece-square values for men fitted
+  offline by a logistic fit of game results, king centralisation, mobility, and
+  a trade bonus for the side ahead.
 
 ## Run it
 
